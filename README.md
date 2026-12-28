@@ -1,5 +1,7 @@
 # Parchi: an AI front desk for small clinics
 
+[![tests](https://github.com/manuj-rai/parchi-front-desk/actions/workflows/tests.yml/badge.svg)](https://github.com/manuj-rai/parchi-front-desk/actions/workflows/tests.yml)
+
 A working slice of **Parchi**, an AI front desk for one- to three-doctor clinics in tier-2 Indian cities. It answers the clinic's calls in Hindi and Hinglish, gives tokens from the receptionist's board, and sends danger to a hospital in the doctor's own words.
 
 This repository is deliverable 7 of a take-home assessment: decide what v1 is, design it, and build the riskiest piece. The written deliverables (decision memo, call scripts, architecture, AI design and policy, cost sheet, AI-use log) were submitted separately. The clinic, doctor and patients in the demo are made up.
